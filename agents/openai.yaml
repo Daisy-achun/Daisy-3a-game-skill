@@ -1,0 +1,7 @@
+interface:
+  display_name: "3A 游戏生成"
+  short_description: "把一句想法做成高完成度的原创浏览器 3D 游戏，含玩法、画面、自动试玩和评审"
+  default_prompt: "用 $3a-game 把这个想法做成游戏："
+
+policy:
+  allow_implicit_invocation: true
